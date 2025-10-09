@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="UTF-8">
+		<meta name="description" content="booking app form">
+		<meta name="author" content="Абасов Эльмаддин">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	</head>
+	<title>Регистрация</title>
+	<body>
+		<div>
+			<h1>Регистрация на событие</h1>
+			<p>Зарегестрируйся сегодня</p>
+		</div>
+		<div>
+			<form action="/submit-form" method="post">
+				<label for="event_name">Название мероприятия</label><br>
+				<input type="text" id="event_name" name="event_name"><br><br>
+				<label for="num_of_seats">Количество мест</label><br>
+				<input type="text" id="num_of_seats" name="num_of_seats"><br><br>
+                                <label for="user_id">Имя(user_id)</label><br>
+                                <input type="text" id="user_id" name="user_id"><br><br>				
+				<input type="submit" value="Submit">
+			</form>
+		</div>
+	</body>
+</html>
