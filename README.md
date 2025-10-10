@@ -15,9 +15,11 @@ POST /api/bookings/reserve
 # Инструменты
 
  **Установка инструмента pg**
+ 
  Запустите команду npm install pg, чтобы можно было работать с базой данных.
 
  **Установка node.js фреймворка epxress**
+ 
  Зупустите команду npm install epxress 
 
  
