@@ -70,6 +70,25 @@ POST /api/bookings/reserve
   
 * метод storeData(data1, data2, db, tableName1, tableName2, query1, query2, name) - метод сохраняет данные полученыные через форму в таблицах базы данных
 
+## Описание таблиц events и bookings
+
+Описание таблицы events
+
+* id - SERIAL PRIMARY KEY
+* name - название события (VARCHAR)
+* total seats - количество мест (INT)
+
+<img width="1027" height="175" alt="Screenshot from 2025-10-10 13-33-52" src="https://github.com/user-attachments/assets/39bddd0f-0062-48fe-97cf-7b1c633a637f" />
+
+Описание таблицы bookings
+
+* id - SERIAL PRIMARY KEY
+* event_id - INT, CONSTRAINT fk_event FOREIGN KEY (event_id) REFERENCES events(id)
+* user_id - VARCHAR
+* created_at - TIME STAMPS
+
+
+<img width="1065" height="123" alt="Screenshot from 2025-10-10 13-35-14" src="https://github.com/user-attachments/assets/e2f46b9c-b20e-452f-bddf-b93881677079" />
 
 # Описание server.mjs
 
