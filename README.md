@@ -94,6 +94,17 @@ POST /api/bookings/reserve
 
 app.post получает данные через метод POST и передает их методу storeData(data1, data2, db, tableName1, tableName2, query1, query2, name) - метод сохраняет данные полученыные через форму в табблицах базы данных.
 
+# Пример запуска программы
+
+Запускаем node server.mjs переходим по ссылке http://localhost:3000
+
+Пример заполнения формы
+
+<img width="1103" height="532" alt="Screenshot from 2025-10-10 13-55-05" src="https://github.com/user-attachments/assets/851f68a4-5009-4396-9f7d-1491ed94d5a4" />
+
+
+
+
  
 
  
