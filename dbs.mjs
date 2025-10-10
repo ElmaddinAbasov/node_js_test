@@ -103,4 +103,3 @@ export class database
 	}
 };
 
-const db = new database(default_db, my_database, my_database_object, tables, queries);
