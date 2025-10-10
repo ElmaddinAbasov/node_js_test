@@ -55,7 +55,17 @@ POST /api/bookings/reserve
 * Сначала класс подключается к дифолтной базе данных, которую предоставляет PostgreSQL. Подключение к базе данных описывает объект const default_db = {user : 'postgres', password : 'db1996', host : 'localhost', port : 5432, database : 'postgres' };. Чтобы можно было подключиться в системе на которой вы будете запускать программу смените поле password на пароль который вы используете. Подключение происходит с помощью объекта типа Client, который для инициализации берет информацию из объекта default_db
   
 * После этого мы содаем базу данных с именем const my_database = "my_database", которая будет содержать две таблицы const tables = {tb1 : "events", tb2 : "bookings"}, таблицы events и bookings.
+
+ Можно увидеть созданную базу данных const my_database = "my_database"
   
+  <img width="1856" height="702" alt="Screenshot from 2025-10-10 09-50-39" src="https://github.com/user-attachments/assets/2548eeff-6223-40c3-9024-c26f777eee03" />
+
+
+ Можно увидеть созданные таблицы в базе данных
+
+<img width="1860" height="432" alt="Screenshot from 2025-10-10 09-52-35" src="https://github.com/user-attachments/assets/315d558c-3a13-4db2-a477-66a9306f2af8" />
+
+
 * Подключаемся к базе данных и создаем таблицы.
   
 * метод storeData(data1, data2, db, tableName1, tableName2, query1, query2, name) - метод сохраняет данные полученыные через форму в таблицах базы данных
