@@ -103,8 +103,40 @@ app.post получает данные через метод POST и перед�
 <img width="1103" height="532" alt="Screenshot from 2025-10-10 13-55-05" src="https://github.com/user-attachments/assets/851f68a4-5009-4396-9f7d-1491ed94d5a4" />
 
 
+После отправки формы с веб страницы
 
+
+<img width="1834" height="724" alt="Screenshot from 2025-10-11 12-20-38" src="https://github.com/user-attachments/assets/d2f7e7db-725f-4bda-9f27-da2d383451dd" />
+
+Логи server.mjs - выводит значение полей полученных через форму
+
+
+ <img width="1837" height="450" alt="Screenshot from 2025-10-11 12-20-56" src="https://github.com/user-attachments/assets/79bb13de-956b-405f-9708-5bc72ea5a5d9" />
+
+Подключаемся к базе данных my_database через команду /c my_database
+
+
+ <img width="1828" height="101" alt="Screenshot from 2025-10-11 12-21-14" src="https://github.com/user-attachments/assets/9a98d666-9b95-4994-b6a6-cb1b4426bc20" />
+
+ Выводим таблицу events
 
  
+<img width="1835" height="289" alt="Screenshot from 2025-10-11 12-21-31" src="https://github.com/user-attachments/assets/c44d9815-3a66-42e7-bf79-3ab912d486eb" />
 
- 
+Выводи таблицу bookings
+
+<img width="1835" height="289" alt="Screenshot from 2025-10-11 12-21-42" src="https://github.com/user-attachments/assets/43b49c83-1877-452a-8b8b-19ee300bdbcf" />
+
+Видим что пользователь user123 зарегестрирован
+
+# Проверка условия что один пользователь не может зарегестрироваться на одно событие два раза
+
+Попробуем снова зарегестрироваться на событие вечернее кино с user_id user123, так как мы уже зарегестрированы то сервер в терминал вывел сообщение, что нельзя зарегестрироваться на данное событие
+
+<img width="1834" height="772" alt="Screenshot from 2025-10-11 12-28-27" src="https://github.com/user-attachments/assets/1b4c8b4f-d637-4d7f-9d4a-b70965606d4f" />
+
+Проверим таблицы. Можно увидеть что пользователь не был зарегестрирован
+
+<img width="1830" height="492" alt="Screenshot from 2025-10-11 12-30-03" src="https://github.com/user-attachments/assets/2779bd0f-c03e-471d-9961-7b5c0d879432" />
+
+
